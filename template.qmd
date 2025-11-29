@@ -1,0 +1,14 @@
+---
+title: "Presentation Title"
+format: aberslide-revealjs
+editor: visual
+author:
+  - name: "Tom Wilson"
+    id: tw
+    orcid: 0000-0003-3112-4682
+    email: tpw2@aber.ac.uk
+    affiliation: 
+      - name: Department of Life Sciences, Aberystwyth University
+        city: Aberystwyth, Wales
+        url: www.aber.ac.uk
+---
